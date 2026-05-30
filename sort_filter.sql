@@ -1,0 +1,1 @@
+SELECT course_id, COUNT(student_id) as num_students FROM enrollment GROUP BY course_id HAVING COUNT(student_id) > 5 ORDER BY num_students DESC;
